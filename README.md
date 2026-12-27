@@ -381,7 +381,7 @@ The log is append-only and does not reset between bot restarts — it persists a
 ## Project Structure
 
 ```
-ariflow-bot/
+floorpulse/
 ├── .env                     # BOT_TOKEN and SUPERVISOR_IDS (never commit this)
 ├── .gitignore
 ├── LICENSE
@@ -416,7 +416,7 @@ ariflow-bot/
 ## Running the Bot
 
 ```bash
-cd path/to/ariflow-bot
+cd path/to/floorpulse
 pip install -r requirements.txt
 python main.py
 ```

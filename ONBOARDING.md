@@ -23,7 +23,7 @@
 ### 1.1 Start the bot
 
 ```bash
-cd path/to/ariflow-bot
+cd path/to/floorpulse
 pip install -r requirements.txt
 python main.py
 ```
@@ -281,7 +281,7 @@ When a safety update is issued, a new QR code will appear on the floor. Scan it 
 | Operator not receiving briefing | Chat ID is `0` in `operators.json` | Operator sends `/start` to bot; add chat ID to file |
 | No standby replacement found | Capability matrix does not cover the station type | Update `data/capabilities.json`; if urgent, assign manually |
 | Old acknowledgment QR still scanning | Bot version mismatch or cached QR | Run `/update` again to generate a fresh QR; old QR is invalidated |
-| Bot not responding | Bot process stopped | Restart: `python main.py` in the ariflow-bot directory |
+| Bot not responding | Bot process stopped | Restart: `python main.py` in the floorpulse directory |
 | Check-in not working | CSV not yet uploaded, or name mismatch | Re-upload CSV; verify operator name in CSV matches `operators.json` exactly |
 
 ---
